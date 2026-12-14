@@ -1,0 +1,13 @@
+[package]
+name = "flock-engine"
+version = "0.1.0"
+edition = "2021"
+description = "A lightweight artificial flocking simulation engine."
+
+[lib]
+name = "_engine"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.23.5", features = ["extension-module"] }
+rand = "0.8.5"
