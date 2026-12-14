@@ -1,0 +1,20 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "flock-sim"
+version = "0.1.0"
+description = "An experimental artificial flocking simulator built with Rust and Python."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+dependencies = ["pygame>=2.5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.maturin]
+python-source = "python"
+module-name = "flock._engine"
+features = ["pyo3/extension-module"]
